@@ -35,7 +35,7 @@ hl.bind(mainMod .. " + up",    hl.dsp.focus({ direction = "up" }))
 hl.bind(mainMod .. " + down",  hl.dsp.focus({ direction = "down" }))
 hl.bind(mainMod .. " + TAB", function()
     hl.dispatch(hl.dsp.window.cycle_next({}))
-    hl.dispatch(hl.dsp.window.bring_to_top({}))
+    --hl.dispatch(hl.dsp.window.bring_to_top({}))
 end)
 
 hl.bind(mainMod .. " + SHIFT + left",  hl.dsp.window.move({ direction = "left", group_aware = true }))
