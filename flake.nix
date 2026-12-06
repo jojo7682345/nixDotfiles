@@ -23,6 +23,7 @@
 				};
 				modules = [ 
 					inputs.home-manager.nixosModules.home-manager
+					inputs.displayMapper.nixosModules.default
 					./settings/home-manager
 					./settings/system 
 				];
@@ -54,10 +55,11 @@
 			repo = "home-manager";
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
-		
-		hyprland = {
-			url = "github:jojo7682345/Hyprland";
-		};
+
+		displayMapper = {
+            url = "github:jojo7682345/DisplayMapper";
+            inputs.nixpkgs.follows = "nixpkgs";
+        };
 
 		flakeTemplates = {
 			url = "github:jojo7682345/flakeTemplates";
